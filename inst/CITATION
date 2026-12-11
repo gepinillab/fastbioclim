@@ -3,7 +3,8 @@ citHeader("To cite the 'fastbioclim' package in publications, please use:")
 # Citation for your published Software Note / Article
 bibentry(
   bibtype = "Article",
-  title   = "fastbioclim: An R package for creating custom‐time bioclimatic and derived environmental summary variables",
+  key     = "PinillaBuitrago2026",
+  title   = "fastbioclim: An R package for creating custom-time bioclimatic and derived environmental summary variables",
   author  = c(
     person(given = "Gonzalo E.", family = "Pinilla-Buitrago", email = "gepinillab@gmail.com"),
     person(given = "Luis", family = "Osorio-Olvera")
@@ -12,7 +13,7 @@ bibentry(
   year    = "2026",
   volume  = "17",
   number  = "5",
-  pages   = "1585-1594",
+  pages   = "1585--1594",
   doi     = "10.1111/2041-210x.70291",
-  textVersion = "Pinilla‐Buitrago, G. E., & Osorio‐Olvera, L. (2026). fastbioclim: An R package for creating custom‐time bioclimatic and derived environmental summary variables. Methods in Ecology and Evolution., 17(5), 1585-1594. doi:10.1111/2041-210x.70291"
+  textVersion = "Pinilla-Buitrago, G. E., & Osorio-Olvera, L. (2026). fastbioclim: An R package for creating custom-time bioclimatic and derived environmental summary variables. Methods in Ecology and Evolution, 17(5), 1585-1594. https://doi.org/10.1111/2041-210x.70291"
 )
