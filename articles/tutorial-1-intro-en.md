@@ -61,11 +61,10 @@ install.packages("remotes")
 remotes::install_github("gepinillab/fastbioclim")
 ```
 
-    ## future (1.80.0 -> 1.82.0) [CRAN]
-    ## qs2    (0.3.1  -> 0.4.0 ) [CRAN]
+    ## RcppArmad... (NA -> 15.8.0-1) [CRAN]
 
     ## ── R CMD build ─────────────────────────────────────────────────────────────────
-    ## * checking for file ‘/tmp/Rtmppba2vu/remotes21e05a4945e6/gepinillab-fastbioclim-9fbc938/DESCRIPTION’ ... OK
+    ## * checking for file ‘/tmp/Rtmp2jGAe0/remotes28bd79ffde3f/gepinillab-fastbioclim-67d1bc9/DESCRIPTION’ ... OK
     ## * preparing ‘fastbioclim’:
     ## * checking DESCRIPTION meta-information ... OK
     ## * checking for LF line-endings in source and make files and shell scripts
@@ -77,6 +76,14 @@ remotes::install_github("gepinillab/fastbioclim")
 # Install to get the package example data 
 remotes::install_github("gepinillab/egdata.fastbioclim")
 ```
+
+    ## ── R CMD build ─────────────────────────────────────────────────────────────────
+    ## * checking for file ‘/tmp/Rtmp2jGAe0/remotes28bd5a2ead9f/gepinillab-egdata.fastbioclim-f40549e/DESCRIPTION’ ... OK
+    ## * preparing ‘egdata.fastbioclim’:
+    ## * checking DESCRIPTION meta-information ... OK
+    ## * checking for LF line-endings in source and make files and shell scripts
+    ## * checking for empty or unneeded directories
+    ## * building ‘egdata.fastbioclim_0.1.0.tar.gz’
 
 Install and load the necessary packages:
 
@@ -413,10 +420,10 @@ plot(bio10_mex - bio10_war)
 If you use **fastbioclim** in your research, please cite our software
 note:
 
-> Pinilla‐Buitrago, G. E., & Osorio‐Olvera, L. (2026). fastbioclim: An R
-> package for creating custom‐time bioclimatic and derived environmental
-> summary variables. Methods in Ecology and Evolution., 17(5),
-> 1585-1594. <doi:10.1111/2041-210x.70291>
+> Pinilla-Buitrago, G. E., & Osorio-Olvera, L. (2026). fastbioclim: An R
+> package for creating custom-time bioclimatic and derived environmental
+> summary variables. *Methods in Ecology and Evolution*, *17*(5),
+> 1585–1594. <https://doi.org/10.1111/2041-210x.70291>
 
 To get the most up-to-date citation format from within R, you can always
 run:

@@ -192,15 +192,17 @@ plot(large_scale_vars[["bio11"]])
 If you use **fastbioclim** in your research, please cite our software
 note:
 
-Pinilla‐Buitrago, G. E., & Osorio‐Olvera, L. (2026). fastbioclim: An R
-package for creating custom‐time bioclimatic and derived environmental
-summary variables. Methods in Ecology and Evolution., 17(5), 1585-1594.
-<doi:10.1111/2041-210x.70291>
+Pinilla-Buitrago, G. E., & Osorio-Olvera, L. (2026). fastbioclim: An R
+package for creating custom-time bioclimatic and derived environmental
+summary variables. *Methods in Ecology and Evolution*, *17*(5),
+1585–1594. <https://doi.org/10.1111/2041-210x.70291>
 
 You can also retrieve this citation, and its bibtex format, at any time
 from within R by running:
 
 ``` r
+
+citation("fastbioclim")
 ```
 
 ## Under Active Development

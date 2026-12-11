@@ -47,12 +47,6 @@ de progreso y ejecutar los cálculos en paralelo para mayor eficiencia.
 # Cargar los paquetes
 library(fastbioclim)
 library(terra)
-```
-
-    ## terra 1.9.50
-
-``` r
-
 library(progressr)
 
 # Configurar el procesamiento en paralelo para acelerar los cálculos
@@ -141,7 +135,7 @@ tmax_avg_longterm <- calculate_average(
 
     ## Writing final GeoTIFFs...
 
-    ## Processing complete. Final rasters are in: /tmp/Rtmp1M0quH/tmax_belize_longterm_avg
+    ## Processing complete. Final rasters are in: /tmp/RtmpuG8FrE/tmax_belize_longterm_avg
 
 ``` r
 
@@ -255,7 +249,7 @@ tmax_roll_avg <- calculate_roll(
 
     ## Writing final GeoTIFFs...
 
-    ## Processing complete. Final rasters are in: /tmp/Rtmp1M0quH/tmax_belize_rolling_avg
+    ## Processing complete. Final rasters are in: /tmp/RtmpuG8FrE/tmax_belize_rolling_avg
 
 ``` r
 
@@ -363,7 +357,7 @@ tmax_roll_custom <- calculate_roll(
 
     ## Writing final GeoTIFFs...
 
-    ## Processing complete. Final rasters are in: /tmp/Rtmp1M0quH/tmax_belize_custom_names
+    ## Processing complete. Final rasters are in: /tmp/RtmpuG8FrE/tmax_belize_custom_names
 
 ``` r
 
@@ -428,10 +422,10 @@ de datos.
 Si utilizas **fastbioclim** en tu investigación, por favor cita nuestro
 *Software Note*:
 
-> Pinilla‐Buitrago, G. E., & Osorio‐Olvera, L. (2026). fastbioclim: An R
-> package for creating custom‐time bioclimatic and derived environmental
-> summary variables. Methods in Ecology and Evolution., 17(5),
-> 1585-1594. <doi:10.1111/2041-210x.70291>
+> Pinilla-Buitrago, G. E., & Osorio-Olvera, L. (2026). fastbioclim: An R
+> package for creating custom-time bioclimatic and derived environmental
+> summary variables. *Methods in Ecology and Evolution*, *17*(5),
+> 1585–1594. <https://doi.org/10.1111/2041-210x.70291>
 
 Para obtener el formato de cita más actualizado desde R, siempre puedes
 usar:
